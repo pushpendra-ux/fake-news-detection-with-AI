@@ -1,0 +1,13 @@
+.venv/
+
+.vscode/
+
+__pycache__/
+
+*.csv
+
+*.pickle
+*.pkl
+
+*.log
+*.tmp
