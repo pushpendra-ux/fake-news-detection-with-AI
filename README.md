@@ -3,8 +3,8 @@
 <img src="/static/assets/logo.png" class="center">
 </p>
 
-# Hoax Radar  :bulb:
-Hoax Radar is an implementation of a Fake News Detection Flask Web Application using Natural Language Processing and Machine Learning with Python
+# Trustify  :bulb:
+Trustify is an implementation of a Fake News Detection Flask Web Application using Natural Language Processing and Machine Learning with Python
 
 ## Background  :newspaper:
 Fake news has been one of the hardest problems to solve in recent times. It has been an important talk recently in the general public due to online media outlets such as social media and blogs. According to a BBC survey, almost 79% of internet users are worried since anything online can be real or fake news. Fake news can be used as a weapon in manipulating people and initiating fake propagandas when the problem is not addressed.
@@ -47,7 +47,6 @@ This web application was built on the Python programming language.
 </p>
 
 Feel free to clone and improve on this end to end ML application!
-Reach me at my email for any further inquiries.
 
 
 
